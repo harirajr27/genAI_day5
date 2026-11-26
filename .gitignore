@@ -1,3 +1,6 @@
-.env
-venv/
-__pycache__/
+*
+!.gitignore
+!readme.md
+!main2.py
+!prompts/
+!prompts/**
