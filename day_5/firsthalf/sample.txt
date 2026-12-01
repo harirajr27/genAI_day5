@@ -1,0 +1,4 @@
+Customer: Rahul
+Order ID: #12345
+Status: Shipped on November 30, expected delivery by Friday.
+Invoice: Will be emailed by the billing team within 24 hours.
